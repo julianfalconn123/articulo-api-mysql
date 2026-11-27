@@ -1,0 +1,234 @@
+{
+  "info": {
+    "_postman_id": "a7f24d18-8c2b-49d0-91b5-21e9f0c41e10",
+    "name": "Articulo API MySQL",
+    "description": "Colección completa con los 12 casos de prueba obligatorios para la API REST de Artículos con Spring Boot y MySQL.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "01. Consultar tabla sin registros (Caso 11 - HTTP 200 Lista vacía)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos"]
+        }
+      }
+    },
+    {
+      "name": "02. Crear un artículo - Teclado (Caso 1 - HTTP 200)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Teclado\",\n  \"precio\": 15000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/articulos",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos"]
+        }
+      }
+    },
+    {
+      "name": "03. Crear un segundo artículo - Mouse (Caso 2 - HTTP 200)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Mouse\",\n  \"precio\": 8000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/articulos",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos"]
+        }
+      }
+    },
+    {
+      "name": "04. Listar todos los artículos (Caso 3 - HTTP 200)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos"]
+        }
+      }
+    },
+    {
+      "name": "05. Consultar un artículo existente por ID 1 (Caso 4 - HTTP 200)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos", "1"]
+        }
+      }
+    },
+    {
+      "name": "06. Consultar un artículo inexistente ID 9999 (Caso 5 - HTTP 404)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/9999",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos", "9999"]
+        }
+      }
+    },
+    {
+      "name": "07. Modificar un artículo existente ID 1 (Caso 6 - HTTP 200)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Teclado mecánico\",\n  \"precio\": 25000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos", "1"]
+        }
+      }
+    },
+    {
+      "name": "08. Modificar un artículo inexistente ID 9999 (Caso 7 - HTTP 404)",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Monitor\",\n  \"precio\": 120000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/9999",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos", "9999"]
+        }
+      }
+    },
+    {
+      "name": "09. Eliminar un artículo existente ID 1 (Caso 8 - HTTP 204)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos", "1"]
+        }
+      }
+    },
+    {
+      "name": "10. Consultar el artículo eliminado ID 1 (Caso 9 - HTTP 404)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos", "1"]
+        }
+      }
+    },
+    {
+      "name": "11. Eliminar un artículo inexistente ID 9999 (Caso 10 - HTTP 404)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/9999",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos", "9999"]
+        }
+      }
+    },
+    {
+      "name": "12. Verificar persistencia tras reiniciar la app (Caso 12 - HTTP 200)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "articulos"]
+        }
+      }
+    }
+  ]
+}

@@ -129,4 +129,5 @@ Ruta base: `http://localhost:8080/api/articulos`
 
 ## 7. Grabación de Pruebas y Defensa
 
-- **Enlace al video en YouTube:** `[Pegar aquí el link del video de la defensa antes del 4/12]`
+- **Enlace al video en YouTube:** `
+https://youtu.be/yQhr93oJxTE`
